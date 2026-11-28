@@ -1,6 +1,6 @@
 <a href="https://lawrencehorne.com">
   <img
-    alt="Building Maintainable Systems for practical challenges with accessibility in mind"
+    alt="Building maintainable AI systems alongside clients, with accessibility in mind"
     src="https://raw.githubusercontent.com/foxtrottwist/foxtrottwist/main/assets/github-banner.png"
   />
 </a>
