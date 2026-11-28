@@ -1,6 +1,6 @@
 <a href="https://lawrencehorne.com">
   <img
-    alt="Building maintainable AI systems alongside clients, with accessibility in mind"
+    alt="Law Horne, Senior AI Engineer. Building maintainable AI systems alongside clients, with accessibility in mind. ASL fluent."
     src="https://raw.githubusercontent.com/foxtrottwist/foxtrottwist/main/assets/github-banner.png"
   />
 </a>
