@@ -5,7 +5,7 @@
   />
 </a>
 
-8+ years with React, TypeScript, and component architecture. ASL fluent, focused on inclusive design that works for everyone.
+Senior AI Engineer and Forward Deployed Engineer at Crowe Studio, working directly with clients. 8+ years with React, TypeScript, and component architecture. ASL fluent, focused on inclusive design that works for everyone.
 
 ## Professional Highlights
 At Zylo:
